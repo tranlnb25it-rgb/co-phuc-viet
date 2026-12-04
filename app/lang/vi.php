@@ -1,6 +1,6 @@
 <?php
 return [
-    'brand'   => 'Cổ Phục Việt',
+    'brand'   => 'Việt Y',
     'tagline' => 'Gìn giữ hồn Việt qua từng đường kim mũi chỉ',
 
     'nav' => [
@@ -293,7 +293,7 @@ return [
     'auth' => [
         'pageTitle'     => 'Đăng nhập / Đăng ký',
         'loginTitle'    => 'Đăng nhập',
-        'loginLead'     => 'Chào mừng bạn quay lại với Cổ Phục Việt.',
+        'loginLead'     => 'Chào mừng bạn quay lại với Việt Y.',
         'registerTitle' => 'Tạo tài khoản',
         'registerLead'  => 'Chỉ mất 30 giây — mua sắm nhanh hơn ở những lần sau.',
         'email'         => 'Email',
@@ -308,7 +308,7 @@ return [
         'register'      => 'Tạo tài khoản',
         'registering'   => 'Đang tạo tài khoản…',
         'forgot'        => 'Quên mật khẩu? Gọi :phone để được hỗ trợ đặt lại.',
-        'agree'         => 'Tôi đồng ý để Cổ Phục Việt lưu thông tin nhằm xử lý đơn hàng.',
+        'agree'         => 'Tôi đồng ý để Việt Y lưu thông tin nhằm xử lý đơn hàng.',
         'benefitsTitle' => 'Quyền lợi thành viên',
         'benefits'      => [
             ['icon' => 'truck',    'text' => 'Theo dõi mọi đơn hàng và tiến độ may đo'],
@@ -475,7 +475,7 @@ return [
         'helpful'     => 'Hữu ích',
         'helpfulCount'=> 'Hữu ích (:count)',
         'voted'       => 'Cảm ơn bạn đã đánh giá hữu ích',
-        'shopReply'   => 'Phản hồi từ Cổ Phục Việt',
+        'shopReply'   => 'Phản hồi từ Việt Y',
         'more'        => 'Xem thêm đánh giá',
         'empty'       => 'Không có đánh giá nào phù hợp bộ lọc.',
         'viewPhoto'   => 'Xem ảnh',

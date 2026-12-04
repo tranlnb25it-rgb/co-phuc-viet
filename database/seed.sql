@@ -1,5 +1,5 @@
 -- =============================================================
---  Cổ Phục Việt — sample data. Run AFTER schema.sql.
+--  Việt Y — sample data. Run AFTER schema.sql.
 --  Admin login: admin@cophucviet.vn / Admin@123  (đổi mật khẩu khi triển khai thật)
 --  Image URLs starting with "placeholder:" are rendered by the client as labelled colour boxes.
 -- =============================================================

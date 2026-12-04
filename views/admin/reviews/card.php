@@ -54,7 +54,7 @@ $fit = ['small' => 'Hơi chật', 'true' => 'Vừa vặn', 'large' => 'Hơi rộ
         <details class="group">
           <summary class="cursor-pointer list-none rounded-sm border border-line px-3 py-1.5 hover:border-gold [&::-webkit-details-marker]:hidden"><?= $r['reply'] ? 'Sửa phản hồi' : 'Trả lời' ?></summary>
           <form class="mt-2 w-[min(560px,80vw)]" data-review-reply="<?= e($api . '/reply') ?>">
-            <textarea name="reply" rows="3" maxlength="1000" class="input resize-y" placeholder="Cảm ơn bạn đã tin chọn Cổ Phục Việt…"><?= e($r['reply'] ?? '') ?></textarea>
+            <textarea name="reply" rows="3" maxlength="1000" class="input resize-y" placeholder="Cảm ơn bạn đã tin chọn Việt Y…"><?= e($r['reply'] ?? '') ?></textarea>
             <span class="block text-xs text-crimson" data-error-for="reply"></span>
             <div class="mt-1 flex items-center gap-2">
               <button class="btn-primary px-4! py-1.5!">Đăng phản hồi</button>

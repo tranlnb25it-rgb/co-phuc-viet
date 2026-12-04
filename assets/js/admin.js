@@ -1,4 +1,4 @@
-/* Cổ Phục Việt — admin. Pages are rendered by PHP; this adds Ajax for filters, toggles, stock, images and orders. */
+/* Việt Y — admin. Pages are rendered by PHP; this adds Ajax for filters, toggles, stock, images and orders. */
 (function () {
   'use strict';
 

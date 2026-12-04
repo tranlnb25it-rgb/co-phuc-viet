@@ -16,7 +16,7 @@ return [
     'timezone'   => 'Asia/Ho_Chi_Minh',   // used by both PHP and MySQL (per connection)
     // Shop details printed on invoices / packing slips
     'store' => [
-        'name'    => 'Cổ Phục Việt',
+        'name'    => 'Việt Y',
         'address' => 'Huế, Việt Nam',
         'phone'   => '0900 000 000',
         'email'   => 'lienhe@cophucviet.vn',
@@ -25,6 +25,6 @@ return [
     'bank' => [
         'name'    => 'Vietcombank — CN Huế',
         'account' => '0000 0000 0000',
-        'holder'  => 'CO PHUC VIET',
+        'holder'  => 'VIET Y',
     ],
 ];

@@ -1,4 +1,4 @@
-/* Cổ Phục Việt — front-end behaviour. Pages are rendered by PHP; this file only adds Ajax and small UI touches. */
+/* Việt Y — front-end behaviour. Pages are rendered by PHP; this file only adds Ajax and small UI touches. */
 (function () {
   'use strict';
 

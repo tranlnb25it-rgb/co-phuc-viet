@@ -1,6 +1,6 @@
 <?php
 return [
-    'brand'   => 'Cổ Phục Việt',
+    'brand'   => 'Việt Y',
     'tagline' => 'Preserving the Vietnamese spirit, stitch by stitch',
 
     'nav' => [
@@ -293,7 +293,7 @@ return [
     'auth' => [
         'pageTitle'     => 'Sign in / Register',
         'loginTitle'    => 'Sign in',
-        'loginLead'     => 'Welcome back to Cổ Phục Việt.',
+        'loginLead'     => 'Welcome back to Việt Y.',
         'registerTitle' => 'Create an account',
         'registerLead'  => 'Takes 30 seconds — checkout faster next time.',
         'email'         => 'Email',
@@ -308,7 +308,7 @@ return [
         'register'      => 'Create account',
         'registering'   => 'Creating account…',
         'forgot'        => 'Forgot your password? Call :phone and we will reset it.',
-        'agree'         => 'I agree that Cổ Phục Việt stores my details to process orders.',
+        'agree'         => 'I agree that Việt Y stores my details to process orders.',
         'benefitsTitle' => 'Member benefits',
         'benefits'      => [
             ['icon' => 'truck',    'text' => 'Track every order and tailoring progress'],
@@ -475,7 +475,7 @@ return [
         'helpful'     => 'Helpful',
         'helpfulCount'=> 'Helpful (:count)',
         'voted'       => 'Thanks for your feedback',
-        'shopReply'   => 'Reply from Cổ Phục Việt',
+        'shopReply'   => 'Reply from Việt Y',
         'more'        => 'Show more reviews',
         'empty'       => 'No reviews match this filter.',
         'viewPhoto'   => 'View photo',

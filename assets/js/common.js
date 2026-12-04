@@ -1,4 +1,4 @@
-/* Cổ Phục Việt — small UI touches shared by the shop and the admin:
+/* Việt Y — small UI touches shared by the shop and the admin:
    an eye button on every password field, and a "back to top" button. */
 (function () {
   'use strict';

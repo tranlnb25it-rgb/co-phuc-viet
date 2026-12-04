@@ -1,5 +1,5 @@
 -- =============================================================
---  Cổ Phục Việt — database schema (MySQL / MariaDB, XAMPP)
+--  Việt Y — database schema (MySQL / MariaDB, XAMPP)
 --  Re-runnable: drops and recreates all tables in co_phuc_viet.
 -- =============================================================
 CREATE DATABASE IF NOT EXISTS co_phuc_viet

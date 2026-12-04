@@ -13,10 +13,10 @@ final class Settings
 {
     public const DEFAULTS = [
         'store' => [
-            'name' => 'Cổ Phục Việt', 'address' => 'Huế, Việt Nam', 'phone' => '0900 000 000',
+            'name' => 'Việt Y', 'address' => 'Huế, Việt Nam', 'phone' => '0900 000 000',
             'email' => 'lienhe@cophucviet.vn', 'hours' => '8:00 – 21:00 hằng ngày',
         ],
-        'bank'      => ['name' => 'Vietcombank — CN Huế', 'account' => '0000 0000 0000', 'holder' => 'CO PHUC VIET'],
+        'bank'      => ['name' => 'Vietcombank — CN Huế', 'account' => '0000 0000 0000', 'holder' => 'VIET Y'],
         'shipping'  => ['fee' => 30000, 'free_from' => 2000000],
         'inventory' => ['low_stock' => 3],
         'reviews'   => ['auto_approve' => 0],
